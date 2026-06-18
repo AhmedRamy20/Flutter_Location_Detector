@@ -3,11 +3,11 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:location_detector_app/buiseness logic/cubit/phone/auth_cubit.dart';
 import 'package:location_detector_app/buiseness logic/cubit/phone/auth_state.dart';
 import 'package:location_detector_app/constants/strings/strings.dart';
-import 'package:location_detector_app/presentation/widgets/footer_text.dart';
-import 'package:location_detector_app/presentation/widgets/intro_text.dart';
-import 'package:location_detector_app/presentation/widgets/next_button.dart';
-import 'package:location_detector_app/presentation/widgets/phone_form_field.dart';
-import 'package:location_detector_app/presentation/widgets/social_login_section.dart';
+import 'package:location_detector_app/presentation/widgets/auth/footer_text.dart';
+import 'package:location_detector_app/presentation/widgets/auth/intro_text.dart';
+import 'package:location_detector_app/presentation/widgets/auth/next_button.dart';
+import 'package:location_detector_app/presentation/widgets/auth/phone_form_field.dart';
+import 'package:location_detector_app/presentation/widgets/auth/social_login_section.dart';
 
 class LoginView extends StatefulWidget {
   const LoginView({super.key});

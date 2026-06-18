@@ -4,3 +4,6 @@ const otpView = '/OtpView';
 const mapView = '/MapView';
 const terms = '/terms';
 const privacy = '/privacy';
+
+const github = 'https://github.com/AhmedRamy20';
+const linkedIn = 'https://www.linkedin.com/in/ahmedramydev';
